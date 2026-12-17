@@ -1,35 +1,49 @@
-[gd_scene format=3 uid="uid://b0k007g6cd2w4"]
+[gd_scene format=3 uid="uid://c3wat2k7jarrf"]
 
-[ext_resource type="PackedScene" uid="uid://dd4elebyyxu8n" path="res://models/cubo-pruevas/cubo.glb" id="1_hw27t"]
-[ext_resource type="Script" uid="uid://cv43vwgunsiwg" path="res://Codico/gs/sol.gd" id="2_37x5u"]
-[ext_resource type="Script" uid="uid://c2hybedi40rhm" path="res://Codico/c#/Camera3d.cs" id="2_gglsf"]
-[ext_resource type="PackedScene" uid="uid://wfncgwq7by07" path="res://models/cubo-pruevas/piso.glb" id="3_pg16i"]
+[ext_resource type="Script" uid="uid://fmrcjfk2og82" path="res://Codico/c#/Menu.cs" id="1_hw27t"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_37x5u"]
+[node name="MainMenu" type="Control" unique_id=1972567818]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hw27t")
 
-[sub_resource type="Sky" id="Sky_hw27t"]
-sky_material = SubResource("ProceduralSkyMaterial_37x5u")
+[node name="BackGround" type="ColorRect" parent="." unique_id=171847416]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
 
-[sub_resource type="Environment" id="Environment_pg16i"]
-background_mode = 2
-sky = SubResource("Sky_hw27t")
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1503516379]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="Main" type="Node3D" unique_id=936406523]
-script = ExtResource("2_37x5u")
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=789128481]
+layout_mode = 2
+theme_override_constants/separation = 15
 
-[node name="cubo" parent="." unique_id=1265717243 instance=ExtResource("1_hw27t")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9214244, 2.194531, -1.1910028)
+[node name="Title" type="Label" parent="CenterContainer/VBoxContainer" unique_id=556766483]
+layout_mode = 2
+text = "Juego"
 
-[node name="Camera3D" type="Camera3D" parent="cubo" unique_id=1613128243]
-transform = Transform3D(0.9998972, -0.010400116, -0.009873241, 0.010547196, 0.99983245, 0.014963481, 0.009715964, -0.015066078, 0.9998393, 0.7574601, 0.10166454, 6.74938)
-script = ExtResource("2_gglsf")
+[node name="Play" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1120982351]
+layout_mode = 2
+text = "Jugar"
 
-[node name="Sol" type="DirectionalLight3D" parent="." unique_id=1703487874]
-shadow_enabled = true
+[node name="Options" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1194164777]
+layout_mode = 2
+text = "Opciones"
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1781851387]
-environment = SubResource("Environment_pg16i")
-
-[node name="piso" parent="." unique_id=745309228 instance=ExtResource("3_pg16i")]
-
-[node name="Luna" type="DirectionalLight3D" parent="." unique_id=1810812107]
+[node name="Exit" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1117372137]
+layout_mode = 2
+text = "Salir"
