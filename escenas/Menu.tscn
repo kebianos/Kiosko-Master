@@ -1,3 +1,14 @@
 [gd_scene format=3 uid="uid://b0k007g6cd2w4"]
 
-[node name="Main" type="Node3D"]
+[ext_resource type="PackedScene" uid="uid://dd4elebyyxu8n" path="res://models/cubo-pruevas/cubo.glb" id="1_hw27t"]
+
+[node name="Main" type="Node3D" unique_id=936406523]
+
+[node name="cubo" parent="." unique_id=1265717243 instance=ExtResource("1_hw27t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9214244, 0, -1.1910028)
+
+[node name="Camera3D" type="Camera3D" parent="cubo" unique_id=1613128243]
+transform = Transform3D(0.9998972, -0.010400116, -0.009873241, 0.010547196, 0.99983245, 0.014963481, 0.009715964, -0.015066078, 0.9998393, 0.7574601, 0.10166454, 6.74938)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1703487874]
+transform = Transform3D(1, 0, 0, 0, 0.6933024, 0.7206468, 0, -0.7206468, 0.6933024, -0.49265885, 0, -2.9718313)
