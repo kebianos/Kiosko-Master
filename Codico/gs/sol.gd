@@ -1,8 +1,14 @@
-extends DirectionalLight3D
+extends Node3D
 
-# Velocidad de rotación en grados por segundo (ej. 5.0 es un ciclo rápido para probar)
-@export var velocidad_rotacion: float = 5.0
+@onready var sol: DirectionalLight3D = $Sol
+@onready var luna: DirectionalLight3D = $Luna
+@onready var ambiente: Environment = $WorldEnvironment.environment
 
-func _process(delta: float) -> void:
-	# Rota la luz en el eje X local para simular el paso del sol
-	rotate_x(deg_to_rad(velocidad_rotacion * delta))
+func _ready() -> void:
+	ambiente.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+	ambiente.ambient_light_color = Color(0.35, 0.45, 0.75)
+	ambiente.ambient_light_energy = 0.15
+
+	sol.light_energy = 0.0
+	luna.light_color = Color(0.55, 0.70, 1.0)
+	luna.light_energy = 0.15

@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://dd4elebyyxu8n" path="res://models/cubo-pruevas/cubo.glb" id="1_hw27t"]
 [ext_resource type="Script" uid="uid://cv43vwgunsiwg" path="res://Codico/gs/sol.gd" id="2_37x5u"]
+[ext_resource type="Script" uid="uid://c2hybedi40rhm" path="res://Codico/c#/Camera3d.cs" id="2_gglsf"]
+[ext_resource type="PackedScene" uid="uid://wfncgwq7by07" path="res://models/cubo-pruevas/piso.glb" id="3_pg16i"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_37x5u"]
 
@@ -13,17 +15,21 @@ background_mode = 2
 sky = SubResource("Sky_hw27t")
 
 [node name="Main" type="Node3D" unique_id=936406523]
+script = ExtResource("2_37x5u")
 
 [node name="cubo" parent="." unique_id=1265717243 instance=ExtResource("1_hw27t")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9214244, 0, -1.1910028)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9214244, 2.194531, -1.1910028)
 
 [node name="Camera3D" type="Camera3D" parent="cubo" unique_id=1613128243]
 transform = Transform3D(0.9998972, -0.010400116, -0.009873241, 0.010547196, 0.99983245, 0.014963481, 0.009715964, -0.015066078, 0.9998393, 0.7574601, 0.10166454, 6.74938)
+script = ExtResource("2_gglsf")
 
 [node name="Sol" type="DirectionalLight3D" parent="." unique_id=1703487874]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.49265885, 1.0211935, -2.9718313)
-script = ExtResource("2_37x5u")
-velocidad_rotacion = 30.0
+shadow_enabled = true
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1781851387]
 environment = SubResource("Environment_pg16i")
+
+[node name="piso" parent="." unique_id=745309228 instance=ExtResource("3_pg16i")]
+
+[node name="Luna" type="DirectionalLight3D" parent="." unique_id=1810812107]
