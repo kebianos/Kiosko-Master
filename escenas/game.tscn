@@ -65,3 +65,7 @@ position = Vector2(578, 325)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1694277978]
 tile_set = SubResource("TileSet_27b4f")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=381084330]
+position = Vector2(580, 335)
+texture = ExtResource("1_smvyv")

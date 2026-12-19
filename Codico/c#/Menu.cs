@@ -20,7 +20,7 @@ public partial class Menu : Control
 
 	private void OnPlayPressed()
 	{
-		GD.Print("Iniciando juego...");
+		GetTree().ChangeSceneToFile("res://escenas/game.tscn");
 	}
 
 	private void OnOptionsPressed()
