@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Kiosko-Master"
+run/main_scene="uid://c3wat2k7jarrf"
 config/features=PackedStringArray("4.8", "C#", "Mobile")
 config/icon="res://icon.svg"
 

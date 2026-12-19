@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://fmrcjfk2og82" path="res://Codico/c#/Menu.cs" id="1_hw27t"]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_37x5u"]
+
 [node name="MainMenu" type="Control" unique_id=1972567818]
 layout_mode = 3
 anchors_preset = 15
@@ -9,6 +11,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 17
+size_flags_vertical = 17
 script = ExtResource("1_hw27t")
 
 [node name="BackGround" type="ColorRect" parent="." unique_id=171847416]
@@ -34,16 +38,19 @@ theme_override_constants/separation = 15
 
 [node name="Title" type="Label" parent="CenterContainer/VBoxContainer" unique_id=556766483]
 layout_mode = 2
-text = "Juego"
+text = "KIOSKO MASTER"
 
 [node name="Play" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1120982351]
+material = SubResource("CanvasItemMaterial_37x5u")
 layout_mode = 2
 text = "Jugar"
 
 [node name="Options" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1194164777]
+material = SubResource("CanvasItemMaterial_37x5u")
 layout_mode = 2
 text = "Opciones"
 
 [node name="Exit" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1117372137]
+material = SubResource("CanvasItemMaterial_37x5u")
 layout_mode = 2
 text = "Salir"
