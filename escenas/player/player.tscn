@@ -35,3 +35,5 @@ frame_progress = 0.8526318
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1679337550]
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_yh1ye")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=70138151]

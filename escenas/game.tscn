@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://b0qi07uwp1i1j"]
 
 [ext_resource type="PackedScene" uid="uid://d1nbrp8fprwpw" path="res://escenas/player/player.tscn" id="1_smvyv"]
+[ext_resource type="PackedScene" uid="uid://ixh5as8kacpb" path="res://escenas/player/ground.tscn" id="2_62eqe"]
 
 [node name="Game" type="Node2D" unique_id=1794485353]
+
+[node name="Ground" parent="." unique_id=900003942 instance=ExtResource("2_62eqe")]
+position = Vector2(507.00003, 371)
+scale = Vector2(0.99999994, 0.99999994)
 
 [node name="Player" parent="." unique_id=1347328140 instance=ExtResource("1_smvyv")]
 position = Vector2(532, 329)

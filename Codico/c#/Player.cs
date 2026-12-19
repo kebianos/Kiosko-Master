@@ -36,9 +36,9 @@ public partial class Player : Area2D
 		var velocity = Vector2.Zero;
 
 		// Teclado (igual que el tuyo)
-		if (Input.IsActionPressed("move_right")) velocity.X += 1;
-		if (Input.IsActionPressed("move_left"))  velocity.X -= 1;
-		if (Input.IsActionPressed("move_down"))  velocity.Y += 1;
+		if (Input.IsActionPressed("derecha")) velocity.X += 1;
+		if (Input.IsActionPressed("izquierda"))  velocity.X -= 1;
+		if (Input.IsActionPressed("abajo"))  velocity.Y += 1;
 		if (Input.IsActionPressed("arriba"))     velocity.Y -= 1;
 
 		// Tacto: solo si no hay teclas pulsadas, caminamos hacia el destino.
