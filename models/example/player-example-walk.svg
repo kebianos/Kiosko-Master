@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="208.70267mm"
+   height="143.22247mm"
+   viewBox="0 0 208.70267 143.22247"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="208.70267"
+       height="143.22247"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(347.63196,280.3285)">
+    <circle
+       style="fill:#000000;stroke-width:0.256791"
+       id="path1"
+       cx="-276.02075"
+       cy="-208.71725"
+       r="71.611229"
+       inkscape:export-filename="player-example.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <circle
+       style="fill:#ffffff;stroke-width:0.108442"
+       id="circle1"
+       cx="-276.02075"
+       cy="-208.71725"
+       r="30.241167" />
+    <ellipse
+       style="fill:#ffffff;stroke-width:0.264583"
+       id="path2"
+       cx="-193.26611"
+       cy="-199.74948"
+       rx="54.3368"
+       ry="20.067568"
+       inkscape:export-filename="plasyer-example-walk.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+  </g>
+</svg>

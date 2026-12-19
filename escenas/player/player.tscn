@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://d1nbrp8fprwpw"]
+
+[ext_resource type="Script" uid="uid://cbsotk43wg5qx" path="res://Codico/c#/Player.cs" id="1_gpfcj"]
+[ext_resource type="Texture2D" uid="uid://dihgfu0c14pp0" path="res://models/example/player-example-walk.svg" id="2_dm7l5"]
+[ext_resource type="Texture2D" uid="uid://ctt8i6dem26sk" path="res://models/example/player-example.svg" id="3_l6u57"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ws6ms"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dm7l5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_l6u57")
+}],
+"loop": 1,
+"name": &"arriba",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yh1ye"]
+radius = 276.0
+height = 796.0
+
+[node name="Player" type="Area2D" unique_id=1347328140]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_gpfcj")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1240519284]
+sprite_frames = SubResource("SpriteFrames_ws6ms")
+animation = &"arriba"
+frame_progress = 0.8526318
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1679337550]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_yh1ye")
